@@ -28,7 +28,8 @@ button:disabled{opacity:.6;cursor:default}
 [hidden]{display:none!important}
 #list{width:min(760px,100%)}
 #list .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
-#list .card{padding:20px}
+#list .card{padding:20px;display:flex;flex-direction:column}
+#list .card .go{margin-top:auto}
 .card p{margin:0 0 14px}
 .go{display:block;text-align:center;text-decoration:none;border-radius:999px;padding:10px 14px;background:linear-gradient(135deg,var(--blue),var(--violet));color:var(--contrast);font-weight:600}
 #t:focus{outline:none}
